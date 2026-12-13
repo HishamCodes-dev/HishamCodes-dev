@@ -18,8 +18,8 @@ Flutter, Dart, Firebase (Authentication, Firestore), React, JavaScript, HTML, CS
 | [hydration_tracker_app](https://github.com/HishamCodes-dev/hydration_tracker_app) | Flutter app that tracks daily water intake against a daily goal. |
 | [chestXRay](https://github.com/HishamCodes-dev/chestXRay) | Flask app that classifies chest X-rays with a Keras model and flags uncertain results. |
 | [Bab-Sharq-Menu](https://github.com/HishamCodes-dev/Bab-Sharq-Menu) | Bilingual digital menu for New Bab Sharq, in HTML, CSS and JavaScript. |
-| [MENU_CAFE](https://github.com/HishamCodes-dev/MENU_CAFE) | Digital menu for Blue Cafe, in HTML, CSS and JavaScript. |
-| [-Focus-Foundry](https://github.com/HishamCodes-dev/-Focus-Foundry) | Study dashboard with a Pomodoro timer, tasks and quizzes. |
+| [menu-cafe](https://github.com/HishamCodes-dev/menu-cafe) | Digital menu for Blue Cafe, in HTML, CSS and JavaScript. |
+| [Focus-Foundry](https://github.com/HishamCodes-dev/Focus-Foundry) | Study dashboard with a Pomodoro timer, tasks and quizzes. |
 
 ## Live projects
 
